@@ -15,7 +15,6 @@ This repository implements the systematic adaptation of **UltraSeg**—originall
 
 ### Step 1: Prepare Boundary Ground Truth
 Generate boundary annotations for deep supervision:
-```bash
 python makedata/new_boundary.py
 
 ### Step 2: Train
@@ -25,7 +24,4 @@ train_ultraseg.py
 For dual ROI segmentation run:
 train_ultraseg_multi.py    
 
-Performance
-UltraSeg-130K: 89.7 FPS (CPU single-core) / 34.8 FPS (Mobile)
-UltraSeg-500K: 44.6 FPS (CPU single-core) / 16.1 FPS (Mobile)
-Superior zero-shot generalization on external validation (UDIAT, DDTI)
+
